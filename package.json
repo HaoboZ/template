@@ -50,7 +50,7 @@
 		"@types/react": "19.3.4",
 		"@types/react-redux": "7.1.35",
 		"husky": "9.1.7",
-		"sass": "1.109.0",
+		"sass": "2.3.0",
 		"type-fest": "6.0.3",
 		"typescript": "7.1.2"
 	}
