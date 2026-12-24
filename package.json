@@ -26,11 +26,11 @@
 		"@mui/icons-material": "9.6.0",
 		"@mui/material": "9.6.0",
 		"@mui/material-nextjs": "9.6.0",
-		"@reduxjs/toolkit": "2.16.0",
-		"@tanem/react-nprogress": "7.1.16",
+		"@reduxjs/toolkit": "2.17.0",
+		"@tanem/react-nprogress": "7.1.17",
 		"@uidotdev/usehooks": "2.4.1",
 		"@vercel/analytics": "2.0.1",
-		"axios": "1.22.0",
+		"axios": "1.23.0",
 		"change-case": "5.4.4",
 		"events": "3.3.0",
 		"nanoid": "6.0.2",
@@ -38,10 +38,10 @@
 		"notistack": "3.0.2",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
-		"react-redux": "9.3.2",
+		"react-redux": "9.3.3",
 		"redux": "5.0.1",
 		"remeda": "2.62.4",
-		"rooks": "9.9.0"
+		"rooks": "9.9.3"
 	},
 	"devDependencies": {
 		"@next/bundle-analyzer": "16.5.3",
